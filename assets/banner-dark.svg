@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Khánh Tô — Tech Lead at Golden Owl Consulting">
+  <defs>
+    <radialGradient id="glow" cx="86%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20" />
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="1" />
+      <stop offset="55%" stop-color="#34d399" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#30363d" opacity="0.65" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="218" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="220" fill="#0d1117" />
+    <rect x="460" y="0" width="440" height="220" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="900" height="220" fill="url(#glow)" />
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="900" height="2.5" fill="url(#accentLine)" />
+
+    <!-- Top terminal prompt + location pill -->
+    <text x="42" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#10b981" font-weight="600">❯ whoami</text>
+    <text x="116" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">~/khanhuitse05</text>
+
+    <g transform="translate(624, 25)">
+      <rect x="0" y="0" width="234" height="28" rx="14" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#34d399" />
+      <text x="28" y="18.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6edf3" font-weight="500">12+ yrs · Ho Chi Minh City</text>
+    </g>
+
+    <!-- Main Identity -->
+    <text x="42" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#e6edf3" letter-spacing="-0.6">Khánh Tô</text>
+
+    <!-- Role & Company -->
+    <text x="42" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#34d399">Tech Lead<tspan fill="#8b949e" font-weight="400"> @ Golden Owl Consulting</tspan></text>
+
+    <!-- Divider line -->
+    <line x1="42" y1="162" x2="540" y2="162" stroke="#21262d" stroke-width="1" />
+
+    <!-- Domains & Website -->
+    <text x="42" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">
+      Mobile<tspan fill="#10b981"> · </tspan>Web<tspan fill="#10b981"> · </tspan>Backend<tspan fill="#10b981"> · </tspan>AWS &amp; DevOps<tspan fill="#10b981"> · </tspan>Games
+    </text>
+    <text x="858" y="188" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#34d399">khanhto.dev</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="none" stroke="#30363d" stroke-width="1" />
+</svg>
